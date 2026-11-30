@@ -1,0 +1,101 @@
+Verso;Lachmann;Texto;Polaridad;Polaridad_simple;Emoción;Modo;Nota;Etiqueta del anotador;Justificación de la revisión
+v301;797,1;Si hete die wârheit ê vernomen:;NEU;NEU;NONE;NONE;Narrativo: Condwiramurs ya conocía la noticia.;NEU / NONE / NONE;
+v302;797,2;solch botschaft was nâh ir komen,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v303;797,3;daz wendec wære ir klagendiu nôt.;POS;POS;FREUDE;LEX;wendec + klagendiu nôt: fin de la aflicción (cf. v254, wendec al mîn klage).;POS / FREUDE / CONTEXT;"Como v254 (wendec al mîn klage) y v178, la terminación de la aflicción se expresa mediante una fórmula léxica de resolución. El corpus también admite CONTEXT en v162; aquí prima el paralelo literal."
+v304;797,4;der herzoge Kyôt;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v305;797,5;und anders manec werder man;POS;POS;FREUDE;LEX;werder: epíteto de valía cortesana (criterio de v212–213).;POS / FREUDE / LEX;Mantengo POS/FREUDE/LEX por la enumeración laudatoria (v212–213), aunque v195 muestra que werde puede ser NEU cuando funciona como simple epíteto identificador.
+v306;797,6;heten si gefüeret dan;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v307;797,7;ze Terre de salvæsche in den walt,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v308;797,8;dâ mit der tjoste wart gevalt;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v309;797,9;Segramors unt dâ der snê;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v310;797,10;mit bluote sich ir glîcht ê.;POS;POS;LIEBE;CONTEXT;Evoca la escena de la sangre en la nieve (ensimismamiento amoroso, libro VI).;POS / LIEBE / CONTEXT;"Mantengo POS/LIEBE/CONTEXT por la alusión inequívoca al episodio amoroso de sangre y nieve; la sangre no se presenta como lesión. Es inferencia intertextual, no sensación corporal."
+v311;797,11;dâ solte Parzivâl si holn:;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v312;797,12;die reise er gerne mohte doln.;POS;POS;FREUDE;LEX;"gerne: disposición gozosa; doln sin valor negativo aquí.";POS / FREUDE / LEX;"Mantengo POS/FREUDE/LEX: gerne gobierna la disposición favorable a soportar el viaje; doln no basta para atribuir sufrimiento efectivo."
+v313;797,13;disiu mær sagt im ein templeis,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v314;797,14;«manec rîter kurteis;POS;POS;LIEBE;LEX;kurteis (cf. v172).;POS / LIEBE / LEX;Paralelo directo v172: kurteis, LIEBE/LEX.
+v315;797,15;die küngîn hânt mit zühten brâht.»;POS;POS;LIEBE;ACTION;mit zühten brâht: escolta cortés de la reina.;POS / LIEBE / ACTION;Cortesía realizada en la escolta, comparable a v205 y v219 (acción social).
+v316;797,16;Parzivâl was sô bedâht,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v317;797,17;er nam ein teil des grâles schar;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v318;797,18;und reit für Trevrizenden dar.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v319;797,19;des herze wart der mære vrô,;POS;POS;FREUDE;LEX;herze ... vrô: alegría de Trevrizent por la noticia.;POS / FREUDE / LEX;"vrô expresa alegría explícita; cf. v215 y v243."
+v320;797,20;daz Anfortases dinc alsô;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v321;797,21;stuont daz er der tjost niht starp;POS;POS;FREUDE;CONTEXT;niht starp: negación de la muerte, alivio.;POS / FREUDE / CONTEXT;Mantengo POS/FREUDE/CONTEXT: la supervivencia de Anfortas es el contenido de la alegría de v319, a diferencia de una mera negación narrativa (v188).
+v322;797,22;unt im diu vrâge ruowe erwarp.;POS;POS;FREUDE;LEX;ruowe: descanso/paz que la pregunta le procura.;POS / FREUDE / LEX;"ruowe expresa el bienestar obtenido por la pregunta; cf. v274."
+v323;797,23;dô sprach er «got vil tougen hât.;NEU;NEU;NONE;NONE;Reflexión teológica (los secretos de Dios).;NEU / NONE / NONE;
+v324;797,24;wer gesaz ie an sînen rât,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v325;797,25;ode wer weiz ende sîner kraft?;NEU;NEU;NONE;NONE;ende = límite (de su poder), sin carga afectiva.;NEU / NONE / NONE;
+v326;797,26;al die engel mit ir geselleschaft;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v327;797,27;bevindentz nimmer an den ort.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v328;797,28;got ist mensch unt sîns vater wort,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v329;797,29;got ist vater unde suon,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v330;797,30;sîn geist mac grôze helfe tuon.»;POS;POS;FREUDE;LEX;grôze helfe: confianza en la ayuda divina (cf. v79, v256).;POS / FREUDE / LEX;"La ayuda divina tiene valoración positiva; cf. v256, v273."
+v331;798,1;Trevrizent ze Parzivâle sprach;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v332;798,2;«grœzer wunder selten ie geschach,;POS;POS;FREUDE;CONTEXT;wunder: asombro ante el milagro, valor positivo.;POS / FREUDE / CONTEXT;El milagro se evalúa positivamente en relación con v335, no se trata de sorpresa neutra.
+v333;798,3;sît ir ab got erzürnet hât;NEG;NEG;WUT;LEX;erzürnet: el desafío airado de Parzival contra Dios desemboca en el éxito.;MIX / WUT + FREUDE / LEX + CONTEXT;"erzürnet hât expresa haber provocado la ira divina; la satisfacción de la voluntad se sitúa en v335. Paralelo estructural: v181 NEG, v182 POS, sin MIX interversal."
+v334;798,4;daz sîn endelôsiu Trinitât;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v335;798,5;iwers willen werhaft worden ist.;POS;POS;FREUDE;CONTEXT;Dios ha cumplido su voluntad.;POS / FREUDE / CONTEXT;Cumplimiento del deseo, comparable a v180.
+v336;798,6;ich louc durch ableitens list;NEG;NEG;TRAUER;CONTEXT;Confesión de la mentira: culpa.;NEG / TRAUER / CONTEXT;Mantengo NEG/TRAUER/CONTEXT: la confesión de la mentira, unida a la petición de reparación en v338, permite inferir contrición, aunque no se nombra una emoción.
+v337;798,7;vome grâl, wiez umb in stüende.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v338;798,8;gebt mir wandel für die süende:;NEG;NEG;TRAUER;LEX;süende: contrición, petición de penitencia.;NEG / TRAUER / LEX;"Petición de reparación de la culpa; lectura penitencial, no simple fórmula jurídica."
+v339;798,9;ich sol gehôrsam iu nu sîn,;POS;POS;LIEBE;CONTEXT;Ofrecimiento de obediencia (cf. v14).;POS / LIEBE / CONTEXT;"Obediencia ofrecida, paralelo v14; el afecto social se infiere."
+v340;798,10;swester sun unt der hêrre mîn.;NEU;NEU;LIEBE;LEX;Fórmula de parentesco y vasallaje.;NEU / NONE / NONE;swester sun y der hêrre mîn son fórmulas de parentesco y deferencia. Como v163, v184 y v190, la polaridad puede seguir neutra aunque LIEBE quede registrada. La obediencia explícita está en v339.
+v341;798,11;daz die vertriben geiste;NEU;NEU;NONE;NONE;Exposición teológica (ángeles neutrales).;NEU / NONE / NONE;
+v342;798,12;mit der gotes volleiste;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v343;798,13;bî dem grâle wæren,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v344;798,14;kom iu von mir ze mæren,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v345;798,15;unz daz si hulde dâ gebiten.;NEU;NEU;NONE;NONE;hulde en contexto doctrinal, sin carga afectiva.;NEU / NONE / NONE;hulde forma parte de la explicación doctrinal, no de una manifestación individual de afecto.
+v346;798,16;got ist stæt mit sölhen siten,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v347;798,17;er strîtet iemmer wider sie,;NEG;NEG;WUT;CONTEXT;Enemistad perpetua de Dios contra los ángeles caídos.;NEG / WUT / CONTEXT;"Mantengo NEG/WUT/CONTEXT: strîtet iemmer wider expresa oposición divina duradera; WUT representa hostilidad narrativa, no necesariamente ira psicológica."
+v348;798,18;die ich iu ze hulden nante hie.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v349;798,19;swer sîns lônes iht wil tragn,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v350;798,20;der muoz den selben widersagn.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v351;798,21;êweclîch sint si verlorn:;NEG;NEG;NONE;CONTEXT;Condenación eterna (cf. v41).;NEG / FURCHT / CONTEXT;"êweclîch verlorn predica la condenación definitiva de los espíritus; no expresa necesariamente temor ni tristeza de un sujeto. v41 sí implica temor por la salvación del interlocutor; v5–6 permiten polaridad negativa contextual con NONE."
+v352;798,22;die vlust si selbe hânt erkorn.;NEG;NEG;TRAUER;LEX;vlust: pérdida elegida por ellos mismos.;NEG / TRAUER / CONTEXT;vlust designa pérdida, análoga a otros lexemas de perjuicio como unprîs (v17). TRAUER se usa en el sentido amplio de pérdida, no como prueba de arrepentimiento de los ángeles.
+v353;798,23;mich müet et iwer arbeit:;NEG;NEG;TRAUER;LEX;müet + arbeit: a Trevrizent le aflige el padecer de Parzival.;NEG / TRAUER / LEX;müet y arbeit expresan aflicción compasiva, explícita.
+v354;798,24;ez was ie ungewonheit,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v355;798,25;daz den grâl ze keinen zîten;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v356;798,26;iemen möhte erstrîten:;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v357;798,27;ich het iuch gern dâ von genomn.;POS;POS;LIEBE;CONTEXT;gern: deseo protector de apartarlo del empeño.;POS / LIEBE / CONTEXT;Mantengo POS/LIEBE/CONTEXT: el deseo de disuadir a Parzival se entiende como protección, en relación con la aflicción de v353.
+v358;798,28;nu ist ez anders umb iuch komn:;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v359;798,29;sich hât gehœhet iwer gewin.;POS;POS;FREUDE;CONTEXT;gehœhet iwer gewin: elevación de su fortuna.;POS / FREUDE / CONTEXT;"Elevación de la fortuna; cf. v152, v290."
+v360;798,30;nu kêrt an diemuot iwern sin.»;NEU;NEU;NONE;NONE;Exhortación moral a la humildad.;NEU / NONE / NONE;"Mantengo NEU/NONE/NONE: exhortación doctrinal a la humildad, comparable a v13 y v264–265; no equivale automáticamente a devoción afectiva."
+v361;799,1;Parzivâl zuo sîm œheim sprach;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v362;799,2;«ich wil si sehen, diech nie gesach;POS;POS;LIEBE;CONTEXT;Deseo de ver a su esposa.;POS / LIEBE / CONTEXT;Deseo de ver a la esposa, explícitamente confirmado en v365.
+v363;799,3;inre fünf jâren.;NEU;NEU;NONE;NONE;Duración de la separación.;NEU / NONE / NONE;"La duración de la ausencia no basta por sí sola para atribuir tristeza; cf. v244."
+v364;799,4;dô wir bi ein ander wâren,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v365;799,5;si was mir liep: als ist se ouch noch.;POS;POS;LIEBE;LEX;liep: amor declarado por Condwiramurs.;POS / LIEBE / LEX;liep expresa directamente afecto conyugal.
+v366;799,6;dînen rât wil ich haben doch,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v367;799,7;die wîle uns scheidet niht der tôt:;POS;POS;LIEBE;CONTEXT;"Fórmula de vínculo hasta la muerte; tôt negado.";POS / LIEBE / CONTEXT;"La muerte aparece negada como separación; prima la continuidad del vínculo."
+v368;799,8;du riet mir ê in grôzer nôt.;NEG;NEG;TRAUER;LEX;Consejo recibido (gratitud) en grôzer nôt (cf. v3).;MIX / LIEBE + TRAUER / LEX;"grôzer nôt explicita la aflicción anterior. El consejo no constituye por sí solo un segundo polo positivo; el vínculo se formula en v365–367. Compárese v181 (pena anterior) y v3, donde triwe y nôt sí son explícitos y están vinculados."
+v369;799,9;ich wil gein mîme wîbe komn,;POS;POS;LIEBE;CONTEXT;;NEU / NONE / NONE;ich wil gein mîme wîbe komn expresa la voluntad de reunirse con la esposa, corroborada por v362 y v365. No es un desplazamiento ya realizado como v299.
+v370;799,10;der kunft ich gein mir hân vernomn;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v371;799,11;bî dem Plimizœle an einer stat.»;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v372;799,12;urloup er im dô geben bat.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v373;799,13;do bevalh in gote der guote man.;POS;POS;LIEBE;ACTION;"Encomendar a Dios: bendición de despedida; guote.";POS / LIEBE / ACTION;"Bendición de despedida como acción protectora; cf. v205, v219."
+v374;799,14;Parzivâl die naht streich dan:;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v375;799,15;sînen gesellen was der walt wol kunt.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v376;799,16;do ez tagt, dô vant er lieben funt,;POS;POS;FREUDE;LEX;lieben funt: hallazgo grato.;POS / FREUDE / LEX;lieben funt expresa valoración favorable del hallazgo.
+v377;799,17;manec gezelt ûf geslagen.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v378;799,18;ûzem lant ze Brôbarz, hôrt ich sagen,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v379;799,19;was vil banier dâ gestecket,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v380;799,20;manec schilt dernâch getrecket:;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v381;799,21;sîns landes fürsten lâgen dâ.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v382;799,22;Parzivâl der vrâgte wâ;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v383;799,23;diu küngîn selbe læge,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v384;799,24;ob si sunderringes pflæge.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v385;799,25;man zeigte im aldâ si lac;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v386;799,26;und wol gehêrtes ringes pflac,;POS;POS;FREUDE;LEX;wol gehêrt: esplendor del campamento (cf. v229, v232).;POS / FREUDE / LEX;"Mantengo POS/FREUDE/LEX por el elogio explícito de la magnificencia (v229, v232–233); no toda descripción de riqueza es positiva (v115, v222–224)."
+v387;799,27;mit gezelten umbevangen.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v388;799,28;nu was von Katelangen;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v389;799,29;der herzog Kyôt smorgens vruo;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v390;799,30;ûf gestanden: dise riten zuo.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v391;800,1;Des tages blic was dennoch grâ.;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v392;800,2;Kyôt iedoch erkant aldâ;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v393;800,3;des grâles wâpen an der schar:;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v394;800,4;si fuorten turteltûben gar.;NEU;NEU;NONE;NONE;Emblema del Grial (tórtolas), descriptivo.;NEU / NONE / NONE;Emblema heráldico descriptivo, paralelo directo v176.
+v395;800,5;do ersiufte sîn alter lîp,;NEG;NEG;TRAUER;PROCESS;ersiufte: suspiro de Kyot.;NEG / TRAUER / PROCESS;ersiufte es manifestación somática, cf. v260.
+v396;800,6;wan Schoysîân sîn kiusche wîp;NEG;NEG;TRAUER;CONTEXT;Recuerdo de la esposa muerta (kiusche wîp) como causa del suspiro.;NEG / TRAUER / CONTEXT;Mantengo NEG/TRAUER/CONTEXT: la oración causal del suspiro de Kyot culmina en la muerte de v398. kiusche no activa por sí sola MIX. Precedente contextual: v237–239.
+v397;800,7;ze Munsalvæsche im sælde erwarp,;POS;POS;FREUDE;LEX;sælde: dicha que ella le procuró.;POS / FREUDE / LEX;"Mantengo POS/FREUDE/LEX: sælde expresa la dicha pasada, aun dentro del recuerdo doloroso; el contraste se distribuye entre versos, como v181–182."
+v398;800,8;diu von Sigûn gebürte erstarp.;NEG;NEG;TRAUER;CONTEXT;erstarp: muerte de Schoysiane al dar a luz a Sigune.;NEG / TRAUER / CONTEXT;"Muerte de la esposa como causa del duelo, no emoción lexicalizada por erstarp; cf. v4."
+v399;800,9;Kyôt gein Parzivâle gienc,;NEU;NEU;NONE;NONE;;NEU / NONE / NONE;
+v400;800,10;in unt die sîne er wol enpfienc.;POS;POS;LIEBE;ACTION;wol enpfienc: recibimiento cortés (cf. v219).;POS / LIEBE / ACTION;Paralelo literal v219: wol enpfangen, hospitalidad mediante ACTION.
